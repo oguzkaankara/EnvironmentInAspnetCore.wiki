@@ -1,0 +1,1 @@
+Eğer herhangi birşey yapmadan, uygulamanızı, publish edip canlıya aldığımız zaman default olarak production prtamında çalışmaktadır. eğer biz bunu değiştirirsek değiştirdiğimiz ortamda çalışır. 
